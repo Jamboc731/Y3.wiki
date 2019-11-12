@@ -46,6 +46,14 @@ public class MyDumbClass : Monobehaviour
 {
     int i_myInt;
     string s_myString;
+    ///<summary>
+    ///MyFunction increases i_myInt by _delta
+    ///<param name="_delta">This interger is a modifier</param>
+    ///</summary>
+    private void MyFunction(int _delta)
+    {
+        i_myInt += _delta;
+    }
 }
 ```
 ## Derivation and Dependencies:
