@@ -1,4 +1,3 @@
-Welcome to the Y3 wiki!
 # Code Bible
 ## General Practices
 ```
