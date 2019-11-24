@@ -6,7 +6,7 @@ Variable names = variableName;
     float = f_variableName;
     string = s_variableName;
     array = [type]A_variableName; (E.G. int array = iA_variableName;)
-    multidimentsional array = [type][number of dimension]A_variableName; (E.G. int[][] i2A_variableName;)
+    multidimentsional array = [type]A[number of dimension]_variableName; (E.G. int[][] iA2_variableName;)
     list = [type]L_variableName;
 Function names = FunctionName(_variableName);
 Constant names = CONSTNAME
