@@ -20,7 +20,9 @@ interface = IVariableName
 }
 Specific class variable types may not need to follow naming conventions but others should:
         Vector3 V3_moveDirection;
-        Rigidbody rb;
+        Rigidbody rb; // Using initials of the class
+        Mobile mobile;
+One word class names **do not** use single letters however use the entire word.
 Variable should be split by type and if they are private, serialised, public or protected etc and should always have an access type also split into regions:
     #region Privates
     private float f_xInput;
