@@ -9,7 +9,7 @@ Variable names = variableName;
     multidimentsional array = [type]A[number of dimension]_variableName; (E.G. int[][] iA2_variableName;)
     Lists should always be initialised in their definition
     list = [type]L_variableName = new List<T>();  
-Function names = FunctionName(_variableName);
+Function names = FunctionName(_type_variableName);
 Constant names = CONSTNAME
 Class names = ClassName;
 Enums = EVariableName
@@ -43,20 +43,20 @@ Variable should be split by type and if they are private, serialised, public or 
 Docstrings are useful comment blocks that help further define your code and allow for granularity
 ///<summary>
 ///This is my dumb class to show off docstrings
-///<param name="i_myInt">This interger is dumb but does stuff</param>
-///<param name="s_myString">This string is dumb and also does stuff</param>
 ///</summary>
 public class MyDumbClass : Monobehaviour
 {
+    ///<summary>This interger is dumb but does stuff</summary>
     int i_myInt;
+    ///<summary"s_myString">This string is dumb and also does stuff</summary>
     string s_myString;
     ///<summary>
     ///MyFunction increases i_myInt by _delta
-    ///<param name="_delta">This interger is a modifier</param>
     ///</summary>
+    ///<param name="_delta">This interger is a modifier</param>
     private void MyFunction(int _i_delta)
     {
-        i_myInt += _delta;
+        i_myInt += _i_delta;
     }
 }
 ```
@@ -68,7 +68,11 @@ Every time you create a manager, derive from ManagerBase
 ```
 Function()
 {
-    for(int i = 0; i < i_myInt; i++)
+    foreach(var _v_value in whatever)
+    {
+
+    }
+    for(int i = 0; i < _i_myInt; i++)
     {
         if(s_myString != null)
         {
