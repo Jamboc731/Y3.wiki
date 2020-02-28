@@ -7,6 +7,7 @@ Variable names = variableName;
     string = s_variableName;
     array = [type]A_variableName; (E.G. int array = iA_variableName;)
     multidimentsional array = [type]A[number of dimension]_variableName; (E.G. int[][] iA2_variableName;)
+    Dictionary = D_variableName
     Lists should always be initialised in their definition
     list = [type]L_variableName = new List<T>();  
 Function names = FunctionName(_type_variableName);
