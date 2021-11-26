@@ -70,6 +70,8 @@ public class MyDumbClass : Monobehaviour
 ```
 ## Derivation and Dependencies:
 ```
+ControllerBase that any other controllers inherit from to allow for hot swapping to AI controllers
+Base object prefabs that implement unique objects.
 Every time you create a manager, derive from ManagerBase
 ```
 ## Bracing Style:
