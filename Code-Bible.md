@@ -4,14 +4,17 @@
 Function names = FunctionName(_variableName);
 Constant names = CONSTNAME
 Class names = ClassName;
-Enums = EVariableName
+
+enum EVariableName
 {
-    statenameinlower
+    stateName
 }
-interface = IVariableName
+
+interface IVariableName
 {
     IFunctionName();
 }
+
 Variable names = variableName;
     int = i_variableName;
     float = f_variableName;
@@ -21,22 +24,26 @@ Variable names = variableName;
     Lists should always be initialised in their definition
     list = [type]L_variableName = new List<T>();
     ClassName cn_newClass;
+
 Specific class variable types may not need to follow naming conventions but others should:
         Vector3 v_moveDirection;
         Rigidbody rb; // Using initials of the class
         Mobile mobile;
+
 One word class names **do not** use single letters however use the entire word.
-Variable should be split by type and if they are private, serialised, public or protected etc and should always have an access type also split into regions:
-    #region Privates
+
+Group similar variable by functionality using headers or comments
+    // Input settings
     private float f_xInput;
     private string path;
-    
+    // References
     private Rigidbody rb;
-    #endregion
+    private Animator anim;
 
-    #region Serialized
-    [SerializeField] private float f_moveSpeed;
-    #endregion
+    [Header("Movement vars")]
+    [SerializeField, Tooltip("If required")]
+    private float f_moveSpeed;
+    
 ```
 ## Code design:
 ```* Variable names explain WHAT you are doing, comments explain WHY you are doing it.
