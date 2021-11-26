@@ -10,7 +10,7 @@ Variable names = variableName;
     Dictionary = D_variableName
     Lists should always be initialised in their definition
     list = [type]L_variableName = new List<T>();  
-Function names = FunctionName(_type_variableName);
+Function names = FunctionName(_variableName);
 Constant names = CONSTNAME
 Class names = ClassName;
 Enums = EVariableName
