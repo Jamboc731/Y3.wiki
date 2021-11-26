@@ -1,15 +1,6 @@
 # Code Bible
 ## General Practices
 ```
-Variable names = variableName;
-    int = i_variableName;
-    float = f_variableName;
-    string = s_variableName;
-    array = [type]A_variableName; (E.G. int array = iA_variableName;)
-    multidimentsional array = [type]A[number of dimension]_variableName; (E.G. int[][] iA2_variableName;)
-    Dictionary = D_variableName
-    Lists should always be initialised in their definition
-    list = [type]L_variableName = new List<T>();  
 Function names = FunctionName(_variableName);
 Constant names = CONSTNAME
 Class names = ClassName;
@@ -21,8 +12,17 @@ interface = IVariableName
 {
     IFunctionName();
 }
+Variable names = variableName;
+    int = i_variableName;
+    float = f_variableName;
+    string = s_variableName;
+    array = [type]A_variableName; (E.G. int array = iA_variableName;)
+    Dictionary = D_variableName
+    Lists should always be initialised in their definition
+    list = [type]L_variableName = new List<T>();
+    ClassName cn_newClass;
 Specific class variable types may not need to follow naming conventions but others should:
-        Vector3 V3_moveDirection;
+        Vector3 v_moveDirection;
         Rigidbody rb; // Using initials of the class
         Mobile mobile;
 One word class names **do not** use single letters however use the entire word.
