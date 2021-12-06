@@ -24,6 +24,8 @@ Variable names = variableName;
     Lists should always be initialised in their definition
     list = [type]L_variableName = new List<T>();
     ClassName cn_newClass;
+    IInterface Ii_interface;
+    EEnum Ee_enum;
 
 Specific class variable types may not need to follow naming conventions but others should:
         Vector3 v_moveDirection;
